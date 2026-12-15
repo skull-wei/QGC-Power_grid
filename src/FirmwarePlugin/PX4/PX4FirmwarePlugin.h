@@ -33,6 +33,8 @@ public:
     QString             followFlightMode                (void) const override;
     QString             takeOffFlightMode               (void) const override;
     QString             stabilizedFlightMode            (void) const override;
+    QString             positionFlightMode() const override;
+    QString             offboardFlightMode() const override;
     void                pauseVehicle                    (Vehicle* vehicle) const override;
     void                guidedModeRTL                   (Vehicle* vehicle, bool smartRTL) const override;
     void                guidedModeLand                  (Vehicle* vehicle) const override;

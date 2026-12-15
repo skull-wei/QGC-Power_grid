@@ -9,6 +9,16 @@
             "pageDefinition": "General.SettingsUI.json"
         },
         {
+            "name": "G30 Input",
+            "qml": "G30InputDiagnostics.qml",
+            "icon": "qrc:/res/QGCLogoWhite.svg"
+        },
+        {
+            "name": "G30 Mechanism Simulation",
+            "qml": "G30MechanismControl.qml",
+            "icon": "qrc:/res/QGCLogoWhite.svg"
+        },
+        {
             "name": "Fly View",
             "qml": "FlyViewSettings.qml",
             "icon": "qrc:/qmlimages/PaperPlane.svg",

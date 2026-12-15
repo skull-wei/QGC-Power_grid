@@ -48,6 +48,7 @@ public class QGCActivity extends QtActivity {
         if (m_storagePermissionController != null) {
             m_storagePermissionController.onPause();
         }
+        G30InputBridge.pause();
         QGCSDLManager.onPause();
         super.onPause();
     }
@@ -56,6 +57,7 @@ public class QGCActivity extends QtActivity {
     protected void onResume() {
         super.onResume();
         QGCSDLManager.onResume();
+        G30InputBridge.resume(this);
 
         if (m_storagePermissionController != null) {
             final Boolean granted = m_storagePermissionController.onResume();
@@ -68,6 +70,7 @@ public class QGCActivity extends QtActivity {
     @Override
     protected void onDestroy() {
         try {
+            G30InputBridge.destroy();
             QGCSDLManager.cleanup();
             releaseMulticastLock();
             QGCUsbSerialManager.cleanup(this);

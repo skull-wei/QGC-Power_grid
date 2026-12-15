@@ -5,6 +5,15 @@
 
 target_sources(${CMAKE_PROJECT_NAME}
     PRIVATE
+        G30InputController.cc
+        G30InputController.h
+        FlightModeDisplay.h
+        G30FlightInput.h
+        G30MechanismSimulation.h
+        G30SwitchEdge.h
+        G30ControlSession.h
+        G30ControlSession.cc
+        G30CommandState.h
         ColoredSvgImageProvider.cc
         ColoredSvgImageProvider.h
         FactValueGrid.cc

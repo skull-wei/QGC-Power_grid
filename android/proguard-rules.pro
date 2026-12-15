@@ -49,3 +49,6 @@
     public static **[] values();
     public static ** valueOf(java.lang.String);
 }
+
+# G30 input bridge methods are called from Qt JNI by name.
+-keep class org.mavlink.qgroundcontrol.G30InputBridge { *; }

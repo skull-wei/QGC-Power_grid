@@ -42,14 +42,15 @@ RowLayout {
             height:                 1
         }
 
-        QGCLabel {
-            text:               activeVehicle ? activeVehicle.flightMode : qsTr("N/A", "No data to display")
-            font.pointSize:     fontPointSize
-            Layout.alignment:   Qt.AlignCenter
+        G30ModeFeedback {
+            vehicle: _root.activeVehicle
+            actualMode: _root.activeVehicle ? _root.activeVehicle.flightMode : qsTr("N/A", "No data to display")
+            fontPointSize: _root.fontPointSize
+            Layout.alignment: Qt.AlignVCenter
 
             MouseArea {
-                anchors.fill:   parent
-                onClicked:      indicatorDrawer.open()
+                anchors.fill: parent
+                onClicked: indicatorDrawer.open()
             }
         }
     }

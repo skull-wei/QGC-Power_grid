@@ -39,12 +39,11 @@ Item {
             source:                 "/qmlimages/FlightModesComponentIcon.png"
         }
 
-        QGCLabel {
-            id:                 flightModeLabel
-            text:               activeVehicle ? activeVehicle.flightMode : qsTr("N/A", "No data to display")
-            color:              qgcPal.text
-            font.pointSize:     fontPointSize
-
+        G30ModeFeedback {
+            vehicle: control.activeVehicle
+            actualMode: control.activeVehicle ? control.activeVehicle.flightMode : qsTr("N/A", "No data to display")
+            textColor: qgcPal.text
+            fontPointSize: control.fontPointSize
         }
 
         QGCLabel {

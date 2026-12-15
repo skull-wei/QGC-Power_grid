@@ -4,6 +4,8 @@
 
 target_sources(${CMAKE_PROJECT_NAME}
     PRIVATE
+        G30ControlLogicTest.cc
+        G30ControlLogicTest.h
         ObjectItemModelBaseTest.cc
         ObjectItemModelBaseTest.h
         ObjectListModelBaseTest.cc
@@ -21,3 +23,5 @@ add_qgc_test(ObjectItemModelBaseTest LABELS Unit)
 add_qgc_test(ObjectListModelBaseTest LABELS Unit)
 add_qgc_test(QmlObjectListModelTest LABELS Unit)
 add_qgc_test(QmlObjectTreeModelTest LABELS Unit)
+
+add_qgc_test(G30ControlLogicTest LABELS Unit)

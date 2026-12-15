@@ -143,6 +143,16 @@
             "keywords": "audio,volume,sound"
         },
         {
+            "name": "g30FlightInputProtocol",
+            "shortDesc": "G30 flight input protocol",
+            "longDesc": "Select the verified flight controller input protocol before enabling G30 flight input.",
+            "type": "uint32",
+            "default": 0,
+            "enumStrings": "Standard MAVLink/PX4,ACFly K9",
+            "enumValues": "0,1",
+            "label": "G30 Flight Input Protocol"
+        },
+        {
             "name": "virtualJoystick",
             "shortDesc": "Displays an on-screen virtual joystick in the Fly view for manual vehicle control.",
             "longDesc": "If this option is enabled the virtual joystick will be shown on the Fly view.",

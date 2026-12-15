@@ -168,6 +168,8 @@ public:
 
     /// Returns the flight mode for Stabilized
     virtual QString stabilizedFlightMode() const { return QString(); }
+    virtual QString positionFlightMode() const { return QString(); }
+    virtual QString offboardFlightMode() const { return QString(); }
 
     /// Returns the flight mode to use when the operator wants to take back control from autonomouse flight.
     virtual QString takeControlFlightMode() const { return QString(); }

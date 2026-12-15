@@ -631,6 +631,16 @@ QString PX4FirmwarePlugin::stabilizedFlightMode() const
     return _modeEnumToString.value(PX4CustomMode::STABILIZED);
 }
 
+QString PX4FirmwarePlugin::positionFlightMode() const
+{
+    return _modeEnumToString.value(PX4CustomMode::POSCTL_POSCTL);
+}
+
+QString PX4FirmwarePlugin::offboardFlightMode() const
+{
+    return _modeEnumToString.value(PX4CustomMode::OFFBOARD);
+}
+
 bool PX4FirmwarePlugin::isGuidedMode(const Vehicle* vehicle) const
 {
     // Not supported by generic vehicle

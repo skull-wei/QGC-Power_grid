@@ -71,6 +71,8 @@ qt_add_qml_module(AppSettingsModule
         BluetoothSettings.qml
         DebugWindow.qml
         GcsPositionStatus.qml
+        G30InputDiagnostics.qml
+        G30MechanismControl.qml
         HelpSettings.qml
         LinkConfigurationManager.qml
         LogReplaySettings.qml

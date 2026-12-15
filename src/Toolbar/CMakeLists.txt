@@ -9,6 +9,7 @@ qt_add_qml_module(ToolbarModule
         BatteryIndicator.qml
         EscIndicator.qml
         EscIndicatorPage.qml
+        G30ModeFeedback.qml
         FlightModeIndicator.qml
         FlightModeMenuIndicator.qml
         FlyViewToolBar.qml
