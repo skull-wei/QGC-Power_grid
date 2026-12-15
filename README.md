@@ -1,3 +1,9 @@
+# QGC-Power_grid
+
+基于 QGroundControl 的 G30 遥控器与 ACFly 飞控适配项目，包含中文界面、遥控输入、状态反馈和机构模拟功能。
+
+以下保留上游 QGroundControl 项目说明。
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/Dronecode/UX-Design/35d8148a8a0559cd4bcf50bfa2c94614983cce91/QGC/Branding/Deliverables/QGC_RGB_Logo_Horizontal_Positive_PREFERRED/QGC_RGB_Logo_Horizontal_Positive_PREFERRED.svg" alt="QGroundControl Logo" width="500">
 </p>
