@@ -3999,17 +3999,17 @@ Please place your vehicle in water, click the button, and wait. Note that the th
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduCopterFirmwarePlugin.h" line="70" />
       <source>Stabilize</source>
-      <translation>稳定</translation>
+      <translation>自稳模式</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduCopterFirmwarePlugin.h" line="71" />
       <source>Acro</source>
-      <translation>特技Acro</translation>
+      <translation>特技模式</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduCopterFirmwarePlugin.h" line="72" />
       <source>Altitude Hold</source>
-      <translation>高度保持</translation>
+      <translation>定高模式</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduCopterFirmwarePlugin.h" line="73" />
@@ -4024,7 +4024,7 @@ Please place your vehicle in water, click the button, and wait. Note that the th
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduCopterFirmwarePlugin.h" line="75" />
       <source>Loiter</source>
-      <translation>闲逛</translation>
+      <translation>定点悬停</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduCopterFirmwarePlugin.h" line="76" />
@@ -4059,12 +4059,12 @@ Please place your vehicle in water, click the button, and wait. Note that the th
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduCopterFirmwarePlugin.h" line="82" />
       <source>Autotune</source>
-      <translation>自动调谐</translation>
+      <translation>自动调参</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduCopterFirmwarePlugin.h" line="83" />
       <source>Position Hold</source>
-      <translation>持仓</translation>
+      <translation>定点保持</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduCopterFirmwarePlugin.h" line="84" />
@@ -4089,17 +4089,17 @@ Please place your vehicle in water, click the button, and wait. Note that the th
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduCopterFirmwarePlugin.h" line="88" />
       <source>Smart RTL</source>
-      <translation>智能 RTL</translation>
+      <translation>智能返航</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduCopterFirmwarePlugin.h" line="89" />
       <source>Flow Hold</source>
-      <translation>流量保持</translation>
+      <translation>光流定点</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduCopterFirmwarePlugin.h" line="90" />
       <source>Follow</source>
-      <translation>关注</translation>
+      <translation>跟随模式</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduCopterFirmwarePlugin.h" line="91" />
@@ -4109,7 +4109,7 @@ Please place your vehicle in water, click the button, and wait. Note that the th
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduCopterFirmwarePlugin.h" line="92" />
       <source>SystemID</source>
-      <translation>系统ID</translation>
+      <translation>系统辨识</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduCopterFirmwarePlugin.h" line="93" />
@@ -4142,7 +4142,7 @@ Please place your vehicle in water, click the button, and wait. Note that the th
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduPlaneFirmwarePlugin.h" line="60" />
       <source>Stabilize</source>
-      <translation>稳定</translation>
+      <translation>自稳模式</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduPlaneFirmwarePlugin.h" line="61" />
@@ -4152,7 +4152,7 @@ Please place your vehicle in water, click the button, and wait. Note that the th
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduPlaneFirmwarePlugin.h" line="62" />
       <source>Acro</source>
-      <translation>特技Acro</translation>
+      <translation>特技模式</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduPlaneFirmwarePlugin.h" line="63" />
@@ -4187,7 +4187,7 @@ Please place your vehicle in water, click the button, and wait. Note that the th
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduPlaneFirmwarePlugin.h" line="69" />
       <source>Loiter</source>
-      <translation>闲逛</translation>
+      <translation>盘旋</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduPlaneFirmwarePlugin.h" line="70" />
@@ -4212,37 +4212,37 @@ Please place your vehicle in water, click the button, and wait. Note that the th
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduPlaneFirmwarePlugin.h" line="74" />
       <source>QuadPlane Stabilize</source>
-      <translation>四平面稳定</translation>
+      <translation>垂起自稳</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduPlaneFirmwarePlugin.h" line="75" />
       <source>QuadPlane Hover</source>
-      <translation>四平面悬停</translation>
+      <translation>垂起悬停</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduPlaneFirmwarePlugin.h" line="76" />
       <source>QuadPlane Loiter</source>
-      <translation>四平面徘徊</translation>
+      <translation>垂起定点悬停</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduPlaneFirmwarePlugin.h" line="77" />
       <source>QuadPlane Land</source>
-      <translation>四平面陆地</translation>
+      <translation>垂直降落</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduPlaneFirmwarePlugin.h" line="78" />
       <source>QuadPlane RTL</source>
-      <translation>四平面 RTL</translation>
+      <translation>垂起返航</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduPlaneFirmwarePlugin.h" line="79" />
       <source>QuadPlane AutoTune</source>
-      <translation>四平面自动调谐</translation>
+      <translation>垂起自动调参</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduPlaneFirmwarePlugin.h" line="80" />
       <source>QuadPlane Acro</source>
-      <translation>四平面特技</translation>
+      <translation>垂起特技</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduPlaneFirmwarePlugin.h" line="81" />
@@ -4252,7 +4252,7 @@ Please place your vehicle in water, click the button, and wait. Note that the th
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduPlaneFirmwarePlugin.h" line="82" />
       <source>Loiter to QLand</source>
-      <translation>闲逛到昆士兰</translation>
+      <translation>盘旋转垂直降落</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduPlaneFirmwarePlugin.h" line="83" />
@@ -4270,7 +4270,7 @@ Please place your vehicle in water, click the button, and wait. Note that the th
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduRoverFirmwarePlugin.h" line="50" />
       <source>Acro</source>
-      <translation>特技Acro</translation>
+      <translation>特技模式</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduRoverFirmwarePlugin.h" line="51" />
@@ -4290,7 +4290,7 @@ Please place your vehicle in water, click the button, and wait. Note that the th
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduRoverFirmwarePlugin.h" line="54" />
       <source>Loiter</source>
-      <translation>闲逛</translation>
+      <translation>定点保持</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduRoverFirmwarePlugin.h" line="55" />
@@ -4353,7 +4353,7 @@ Please place your vehicle in water, click the button, and wait. Note that the th
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduSubFirmwarePlugin.h" line="113" />
       <source>Acro</source>
-      <translation>特技Acro</translation>
+      <translation>特技模式</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduSubFirmwarePlugin.h" line="114" />
@@ -4383,7 +4383,7 @@ Please place your vehicle in water, click the button, and wait. Note that the th
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduSubFirmwarePlugin.h" line="119" />
       <source>Position Hold</source>
-      <translation>持仓</translation>
+      <translation>位置保持</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/APM/ArduSubFirmwarePlugin.h" line="120" />
@@ -8059,17 +8059,17 @@ VTOL</source>
     <message>
       <location filename="../src/QmlControls/G30InputController.cc" line="287" />
       <source>自稳</source>
-      <translation>自稳</translation>
+      <translation>自稳模式</translation>
     </message>
     <message>
       <location filename="../src/QmlControls/G30InputController.cc" line="288" />
       <source>Offboard</source>
-      <translation>外部控制</translation>
+      <translation>外部控制模式</translation>
     </message>
     <message>
       <location filename="../src/QmlControls/G30InputController.cc" line="289" />
       <source>Position</source>
-      <translation>位置</translation>
+      <translation>定点模式</translation>
     </message>
     <message>
       <location filename="../src/QmlControls/G30InputController.cc" line="290" />
@@ -8171,8 +8171,8 @@ VTOL</source>
     </message>
     <message>
       <location filename="../src/AppSettings/G30InputDiagnostics.qml" line="17" />
-      <source>主摇杆：CH1 横滚、CH2 俯仰、CH3 升降输入、CH4 偏航。标定 1050 / 1500 / 1950；中位油门输入为 50%，请先在 PX4 高度或位置模式仿真验证。</source>
-      <translation>主摇杆：CH1 横滚、CH2 俯仰、CH3 升降输入、CH4 偏航。标定 1050 / 1500 / 1950；中位油门输入为 50%，请先在 PX4 高度或位置模式仿真验证。</translation>
+      <source>主摇杆：CH1 横滚、CH2 俯仰、CH3 油门、CH4 偏航。标定 1050 / 1500 / 1950；油门中位对应 50% 行程，请先在 PX4 仿真中验证定高模式或定点模式。</source>
+      <translation>主摇杆：CH1 横滚、CH2 俯仰、CH3 油门、CH4 偏航。标定 1050 / 1500 / 1950；油门中位对应 50% 行程，请先在 PX4 仿真中验证定高模式或定点模式。</translation>
     </message>
     <message>
       <location filename="../src/AppSettings/G30InputDiagnostics.qml" line="18" />
@@ -8251,8 +8251,8 @@ VTOL</source>
     </message>
     <message>
       <location filename="../src/AppSettings/G30InputDiagnostics.qml" line="44" />
-      <source>左 CH5：上普通上锁／中空／下普通解锁；右 CH6：上自稳／中 Offboard／下 Position。未解锁时启用后同步右拨杆；已解锁恢复不自动切模；左拨杆首次档位只记录。</source>
-      <translation>左 CH5：上普通上锁／中空／下普通解锁；右 CH6：上自稳／中 Offboard／下 Position。未解锁时启用后同步右拨杆；已解锁恢复不自动切模；左拨杆首次档位只记录。</translation>
+      <source>左拨杆 CH5：上档上锁，中档无操作，下档解锁。右拨杆 CH6：上档自稳模式（Stabilized），中档外部控制模式（Offboard），下档定点模式（Position）。未解锁时启用操纵会同步右拨杆档位，已解锁时恢复操纵不会自动切换模式。首次读取左拨杆只记录档位。</source>
+      <translation>左拨杆 CH5：上档上锁，中档无操作，下档解锁。右拨杆 CH6：上档自稳模式（Stabilized），中档外部控制模式（Offboard），下档定点模式（Position）。未解锁时启用操纵会同步右拨杆档位，已解锁时恢复操纵不会自动切换模式。首次读取左拨杆只记录档位。</translation>
     </message>
     <message>
       <location filename="../src/AppSettings/G30InputDiagnostics.qml" line="45" />
@@ -15045,37 +15045,37 @@ Is this really what you want?</source>
     <message>
       <location filename="../src/FirmwarePlugin/PX4/PX4FirmwarePlugin.cc" line="27" />
       <source>Manual</source>
-      <translation>手动</translation>
+      <translation>手动模式</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/PX4/PX4FirmwarePlugin.cc" line="28" />
       <source>Acro</source>
-      <translation>特技Acro</translation>
+      <translation>特技模式</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/PX4/PX4FirmwarePlugin.cc" line="29" />
       <source>Stabilized</source>
-      <translation>自稳</translation>
+      <translation>自稳模式</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/PX4/PX4FirmwarePlugin.cc" line="30" />
       <source>Rattitude</source>
-      <translation>半自稳Rattitude</translation>
+      <translation>半自稳模式</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/PX4/PX4FirmwarePlugin.cc" line="31" />
       <source>Altitude</source>
-      <translation>高度</translation>
+      <translation>定高模式</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/PX4/PX4FirmwarePlugin.cc" line="32" />
       <source>Position</source>
-      <translation>位置</translation>
+      <translation>定点模式</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/PX4/PX4FirmwarePlugin.cc" line="33" />
       <source>Offboard</source>
-      <translation>外部控制</translation>
+      <translation>外部控制模式</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/PX4/PX4FirmwarePlugin.cc" line="34" />
@@ -15090,12 +15090,12 @@ Is this really what you want?</source>
     <message>
       <location filename="../src/FirmwarePlugin/PX4/PX4FirmwarePlugin.cc" line="36" />
       <source>Hold</source>
-      <translation>保持</translation>
+      <translation>保持模式</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/PX4/PX4FirmwarePlugin.cc" line="37" />
       <source>Mission</source>
-      <translation>任务</translation>
+      <translation>任务模式</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/PX4/PX4FirmwarePlugin.cc" line="38" />
@@ -15115,7 +15115,7 @@ Is this really what you want?</source>
     <message>
       <location filename="../src/FirmwarePlugin/PX4/PX4FirmwarePlugin.cc" line="41" />
       <source>Follow Me</source>
-      <translation>跟随Follow Me</translation>
+      <translation>跟随模式</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/PX4/PX4FirmwarePlugin.cc" line="42" />
@@ -15125,32 +15125,32 @@ Is this really what you want?</source>
     <message>
       <location filename="../src/FirmwarePlugin/PX4/PX4FirmwarePlugin.cc" line="43" />
       <source>Orbit</source>
-      <translation>轨道</translation>
+      <translation>环绕飞行</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/PX4/PX4FirmwarePlugin.cc" line="44" />
       <source>Position Slow</source>
-      <translation>位置慢</translation>
+      <translation>低速定点模式</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/PX4/PX4FirmwarePlugin.cc" line="45" />
       <source>Altitude Cruise</source>
-      <translation>高空巡航</translation>
+      <translation>定高巡航模式</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/PX4/PX4FirmwarePlugin.cc" line="46" />
       <source>Termination</source>
-      <translation>终止</translation>
+      <translation>飞行终止</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/PX4/PX4FirmwarePlugin.cc" line="47" />
       <source>VTOL Takeoff</source>
-      <translation>垂直起降起飞</translation>
+      <translation>垂直起飞</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/PX4/PX4FirmwarePlugin.cc" line="48" />
       <source>Guided Course</source>
-      <translation>指导课程</translation>
+      <translation>航向引导模式</translation>
     </message>
     <message>
       <location filename="../src/FirmwarePlugin/PX4/PX4FirmwarePlugin.cc" line="138" />
@@ -15251,7 +15251,7 @@ Is this really what you want?</source>
     <message>
       <location filename="../src/AutoPilotPlugins/PX4/PX4FlightBehavior.cc" line="18" />
       <source>Configure mission, position hold, and altitude mode settings.</source>
-      <translation>配置 Mission, 位置保持 , 和高度模式设置。</translation>
+      <translation>配置任务模式、定点保持和定高模式。</translation>
     </message>
   </context>
   <context>
@@ -20922,7 +20922,7 @@ If a vehicle still has this key configured, you will no longer be able to commun
     <message>
       <location filename="../src/MissionManager/SimpleMissionItem.cc" line="394" />
       <source>Loiter</source>
-      <translation>闲逛</translation>
+      <translation>盘旋</translation>
     </message>
   </context>
   <context>
