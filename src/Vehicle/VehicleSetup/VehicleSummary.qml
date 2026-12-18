@@ -43,10 +43,12 @@ Rectangle {
                 color:			setupComplete ? qgcPal.text : qgcPal.warningText
                 font.bold:      true
                 horizontalAlignment: Text.AlignHCenter
-                text:           setupComplete ?
+                text:           !assessmentAvailable ?
+                    qsTr("仅显示已适配的配置项。QGC 无法验证整机配置是否完成。") : setupComplete ?
                     qsTr("Your vehicle configuration summary appears below. Select components on the left to review or fine-tune settings.") :
                     qsTr("WARNING: Configuration tasks remain before this vehicle is ready to fly. Open the red-marked components on the left to finish setup.")
 
+                readonly property bool assessmentAvailable: QGroundControl.multiVehicleManager.activeVehicle?.autopilotPlugin.setupAssessmentAvailable ?? true
                 property bool setupComplete: QGroundControl.multiVehicleManager.activeVehicle ? QGroundControl.multiVehicleManager.activeVehicle.autopilotPlugin.setupComplete : false
             }
 

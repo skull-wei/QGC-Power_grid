@@ -3,7 +3,9 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
 import QGC
+import QGroundControl
 import QGroundControl.Controls
+import QGroundControl.FactControls
 
 SettingsPage {
     id: root
@@ -14,7 +16,30 @@ SettingsPage {
 
 
     QGCLabel { text: qsTr("G30 遥控与机构"); font.bold: true }
-    QGCLabel { text: qsTr("主摇杆：CH1 横滚、CH2 俯仰、CH3 升降输入、CH4 偏航。标定 1050 / 1500 / 1950；中位油门输入为 50%，请先在 PX4 高度或位置模式仿真验证。"); wrapMode: Text.WordWrap; Layout.maximumWidth: 800 }
+    // G30 自动采集设置
+    FactCheckBox {
+        objectName: "g30AutoStartInput"
+
+        text: qsTr("启动 QGC 时自动采集遥控器输入")
+
+        fact: QGroundControl.settingsManager
+                  .appSettings.g30AutoStartInput
+
+        checkedValue: true
+        uncheckedValue: false
+
+        visible: Qt.platform.os === "android"
+    }
+
+    QGCLabel {
+        text: qsTr("下次启动 QGC 时，在支持的遥控器上自动读取摇杆和拨杆数据。操纵权限仍需手动启用。")
+
+        wrapMode: Text.WordWrap
+        Layout.maximumWidth: 800
+
+        visible: Qt.platform.os === "android"
+    }
+    QGCLabel { text: qsTr("主摇杆：CH1 横滚、CH2 俯仰、CH3 油门、CH4 偏航。标定 1050 / 1500 / 1950；油门中位对应 50% 行程，请先在 PX4 仿真中验证定高模式或定点模式。"); wrapMode: Text.WordWrap; Layout.maximumWidth: 800 }
     QGCLabel { text: qsTr("飞控输入协议（停止飞行输入后切换）") }
     QGCComboBox {
         Layout.preferredWidth: 540
@@ -41,7 +66,7 @@ SettingsPage {
         QGCButton { text: qsTr("停止发送飞行输入"); enabled: root.input.flightEnabled; onClicked: root.input.setFlightEnabled(false) }
     }
     QGCLabel { text: qsTr("停止发送会交由飞控处理手动输入丢失，不是电机停转。恢复采集后需重新启用；空中四轴回中，地面未解锁且处于自稳模式时也允许三轴回中、油门最低。辅助摇杆微调及按键尚未绑定。"); wrapMode: Text.WordWrap; Layout.maximumWidth: 800 }
-    QGCLabel { text: qsTr("左 CH5：上普通上锁／中空／下普通解锁；右 CH6：上自稳／中 Offboard／下 Position。未解锁时启用后同步右拨杆；已解锁恢复不自动切模；左拨杆首次档位只记录。"); wrapMode: Text.WordWrap; Layout.maximumWidth: 800 }
+    QGCLabel { text: qsTr("左拨杆 CH5：上档上锁，中档无操作，下档解锁。右拨杆 CH6：上档自稳模式（Stabilized），中档外部控制模式（Offboard），下档定点模式（Position）。未解锁时启用操纵会同步右拨杆档位，已解锁时恢复操纵不会自动切换模式。首次读取左拨杆只记录档位。"); wrapMode: Text.WordWrap; Layout.maximumWidth: 800 }
     QGCLabel { text: qsTr("目标：%1　实际模式：%2　实际解锁状态：%3").arg(root.control.targetId ?? -1).arg(root.control.actualMode ?? "未知").arg(root.control.armedState ?? "未知"); wrapMode: Text.WordWrap; Layout.maximumWidth: 800 }
     QGCLabel { text: qsTr("控制权限：%1　主摇杆：%2").arg(root.control.authority ?? "未启用").arg(root.control.manualSending ? "发送中" : "停止／暂停"); wrapMode: Text.WordWrap; Layout.maximumWidth: 800 }
     QGCLabel { text: qsTr("Offboard 外部控制：未就绪；本阶段中档意图会被拒绝，实际模式保持由飞控反馈决定。"); wrapMode: Text.WordWrap; Layout.maximumWidth: 800 }

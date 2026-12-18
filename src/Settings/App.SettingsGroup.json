@@ -153,6 +153,14 @@
             "label": "G30 Flight Input Protocol"
         },
         {
+            "name": "g30AutoStartInput",
+            "shortDesc": "Automatically start G30 input acquisition",
+            "longDesc": "Automatically acquire local G30 controller channels when QGroundControl starts on a supported device. Flight control still requires manual authorization.",
+            "type": "bool",
+            "default": false,
+            "label": "G30 Automatic Input Acquisition"
+        },
+        {
             "name": "virtualJoystick",
             "shortDesc": "Displays an on-screen virtual joystick in the Fly view for manual vehicle control.",
             "longDesc": "If this option is enabled the virtual joystick will be shown on the Fly view.",

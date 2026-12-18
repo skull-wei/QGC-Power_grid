@@ -13,6 +13,8 @@
         <intent>
             <action android:name="android.intent.action.TTS_SERVICE" />
         </intent>
+        <package android:name="com.skydroid.rcservice" />
+        <package android:name="com.skydroid.rc_daemon" />
     </queries>
 
     <uses-feature android:name="android.hardware.audio.output" android:required="false" />

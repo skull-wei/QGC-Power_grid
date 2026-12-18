@@ -22,6 +22,7 @@ class AutoPilotPlugin : public QObject
     QML_UNCREATABLE("")
     Q_PROPERTY(QVariantList vehicleComponents   READ vehicleComponents  NOTIFY vehicleComponentsChanged)    ///< List of VehicleComponent objects
     Q_PROPERTY(bool         setupComplete       READ setupComplete      NOTIFY setupCompleteChanged)        ///< false: One or more vehicle components require setup
+    Q_PROPERTY(bool setupAssessmentAvailable READ setupAssessmentAvailable NOTIFY setupAssessmentAvailableChanged)
 
 public:
     explicit AutoPilotPlugin(Vehicle *vehicle, QObject *parent = nullptr);
@@ -57,8 +58,10 @@ public:
     Q_INVOKABLE VehicleComponent *findKnownVehicleComponent(KnownVehicleComponent knownVehicleComponent);
 
     bool setupComplete() const { return _setupComplete; }
+    bool setupAssessmentAvailable() const { return _setupAssessmentAvailable; }
 
 signals:
+    void setupAssessmentAvailableChanged();
     void setupCompleteChanged();
     void vehicleComponentsChanged();
 
@@ -66,6 +69,7 @@ protected:
     Vehicle *_vehicle = nullptr;
     FirmwarePlugin *_firmwarePlugin = nullptr;
     bool _setupComplete = false;
+    bool _setupAssessmentAvailable = true;
 
 private slots:
     void _recalcSetupComplete();

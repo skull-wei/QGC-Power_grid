@@ -20,6 +20,12 @@ Item {
         anchors.bottom:     parent.bottom
         spacing:            ScreenTools.defaultFontPixelWidth * 1.75
 
+        G30ControlIndicator {
+            anchors.top: parent.top
+            anchors.bottom: parent.bottom
+            visible: showIndicator
+        }
+
         Repeater {
             id:     appRepeater
             model:  QGroundControl.corePlugin.toolBarIndicators
