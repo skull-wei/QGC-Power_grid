@@ -3,7 +3,9 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
 import QGC
+import QGroundControl
 import QGroundControl.Controls
+import QGroundControl.FactControls
 
 SettingsPage {
     id: root
@@ -14,6 +16,29 @@ SettingsPage {
 
 
     QGCLabel { text: qsTr("G30 遥控与机构"); font.bold: true }
+    // G30 自动采集设置
+    FactCheckBox {
+        objectName: "g30AutoStartInput"
+
+        text: qsTr("启动 QGC 时自动采集遥控器输入")
+
+        fact: QGroundControl.settingsManager
+                  .appSettings.g30AutoStartInput
+
+        checkedValue: true
+        uncheckedValue: false
+
+        visible: Qt.platform.os === "android"
+    }
+
+    QGCLabel {
+        text: qsTr("下次启动 QGC 时，在支持的遥控器上自动读取摇杆和拨杆数据。操纵权限仍需手动启用。")
+
+        wrapMode: Text.WordWrap
+        Layout.maximumWidth: 800
+
+        visible: Qt.platform.os === "android"
+    }
     QGCLabel { text: qsTr("主摇杆：CH1 横滚、CH2 俯仰、CH3 升降输入、CH4 偏航。标定 1050 / 1500 / 1950；中位油门输入为 50%，请先在 PX4 高度或位置模式仿真验证。"); wrapMode: Text.WordWrap; Layout.maximumWidth: 800 }
     QGCLabel { text: qsTr("飞控输入协议（停止飞行输入后切换）") }
     QGCComboBox {

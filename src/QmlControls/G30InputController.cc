@@ -47,6 +47,18 @@ G30InputController::G30InputController(QObject* parent) : QObject(parent)
         _mechanism.stop("target_changed");
         refreshMechanism();
     });
+
+#ifdef Q_OS_ANDROID
+    // 仅自动采集本地通道，操纵权限仍需手动启用。
+    if (SettingsManager::instance()->appSettings()->g30AutoStartInput()->rawValue().toBool()
+        && QNativeInterface::QAndroidApplication::isActivityContext()) {
+        const QJniObject context = QNativeInterface::QAndroidApplication::context();
+        if (context.isValid()) {
+            QJniObject::callStaticMethod<void>("org/mavlink/qgroundcontrol/G30InputBridge", "requestAutoStart",
+                                               "(Landroid/app/Activity;)V", context.object());
+        }
+    }
+#endif
     _timer.start(100);
     updateSnapshot();
 }

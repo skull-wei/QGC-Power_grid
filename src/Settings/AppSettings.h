@@ -29,6 +29,7 @@ public:
     DEFINE_SETTINGFACT(audioMuted)
     DEFINE_SETTINGFACT(audioVolume)
     DEFINE_SETTINGFACT(g30FlightInputProtocol)
+    DEFINE_SETTINGFACT(g30AutoStartInput)
     DEFINE_SETTINGFACT(virtualJoystick)
     DEFINE_SETTINGFACT(virtualJoystickAutoCenterThrottle)
     DEFINE_SETTINGFACT(virtualJoystickLeftHandedMode)
