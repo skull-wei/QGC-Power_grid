@@ -55,6 +55,18 @@ const QVariantList& PX4AutoPilotPlugin::vehicleComponents(void)
     if (_components.count() == 0 && !_incorrectParameterVersion) {
         if (_vehicle) {
             if (_vehicle->parameterManager()->parametersReady()) {
+                if (ACFlyAirframeComponent::matches(_vehicle)) {
+                    // PX4 calibration, power and tuning pages require a different parameter schema.
+                    _setupAssessmentAvailable = false;
+                    _airframeComponent = new ACFlyAirframeComponent(_vehicle, this, this);
+                    _airframeComponent->setupTriggerSignals();
+                    _components.append(QVariant::fromValue(static_cast<VehicleComponent*>(_airframeComponent)));
+                    _joystickComponent = new JoystickComponent(_vehicle, this, this);
+                    _joystickComponent->setupTriggerSignals();
+                    _components.append(QVariant::fromValue(static_cast<VehicleComponent*>(_joystickComponent)));
+                    emit setupAssessmentAvailableChanged();
+                    return _components;
+                }
                 _airframeComponent = new AirframeComponent(_vehicle, this, this);
                 _airframeComponent->setupTriggerSignals();
                 _components.append(QVariant::fromValue(static_cast<VehicleComponent*>(_airframeComponent)));

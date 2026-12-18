@@ -101,6 +101,7 @@ qt_add_qml_module(AutoPilotPluginsPX4Module
         ${_config_generated_qml}
 
         # Hand-coded pages and components
+        ACFlyAirframe.qml
         ActuatorComponent.qml
         ActuatorFact.qml
         ActuatorSlider.qml

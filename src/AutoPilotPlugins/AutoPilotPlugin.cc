@@ -36,6 +36,8 @@ void AutoPilotPlugin::_recalcSetupComplete()
         }
     }
 
+    // A read-only subset of components cannot establish vehicle readiness.
+    newSetupComplete = newSetupComplete && setupAssessmentAvailable();
     if (_setupComplete != newSetupComplete) {
         _setupComplete = newSetupComplete;
         emit setupCompleteChanged();
@@ -56,7 +58,7 @@ void AutoPilotPlugin::parametersReadyPreChecks()
         }
     }
 
-    if (!_setupComplete) {
+    if (setupAssessmentAvailable() && !_setupComplete) {
         QGC::showAppMessage(tr("Configuration tasks remain before this vehicle is ready to fly. See Vehicle Configuration for details."));
     }
 }
